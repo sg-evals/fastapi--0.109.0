@@ -6,7 +6,7 @@ coverage[toml] >= 6.5.0,< 8.0
 mypy ==1.4.1
 ruff ==0.1.2
 email_validator >=1.1.1,<3.0.0
-dirty-equals ==0.6.0
+dirty-equals ==0.11
 # TODO: once removing databases from tutorial, upgrade SQLAlchemy
 # probably when including SQLModel
 sqlalchemy >=1.3.18,<1.4.43
